@@ -1,0 +1,9 @@
+{
+  "FOR THE GLORY",
+  "RX",
+  "ITS NOT OVER",
+  "SEVEN NATION ARMY",
+  "BACK FROM THE DEAD",
+  "FINISH LINE",
+  "MONSTOR"
+  }
